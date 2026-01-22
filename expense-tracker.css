@@ -7,6 +7,7 @@
 body {
     background: linear-gradient(135deg, #287756 0%, #8deedb 100%);
     font-family: 'poppins', sans-serif;
+    background-attachment: fixed;
     min-height: 100vh;
     display: flex;
     justify-content: center;
